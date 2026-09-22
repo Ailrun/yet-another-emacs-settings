@@ -22,7 +22,7 @@
 !/transient/levels.el
 
 # Ltex dictionary
-!/lsp-ltex-plus
+!/lsp-ltex-plus/
 
 # emacs binary compiled files
 *.elc
