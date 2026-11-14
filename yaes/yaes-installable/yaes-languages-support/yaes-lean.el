@@ -8,9 +8,10 @@
 
 (use-package lean4-mode
   :if (version<= "29.1" emacs-version)
-  :vc (:url "https://github.com/leanprover-community/lean4-mode.git"
-            :rev :last-release
-            :doc lean4-mode.texi)
+  :ensure (lean4-mode
+           :host github
+           :repo "leanprover-community/lean4-mode"
+           :files ("*.el" "data"))
   :mode
   ("\\.lean\\'" . lean4-mode)
   :interpreter
