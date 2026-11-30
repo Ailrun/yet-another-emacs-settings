@@ -11,7 +11,7 @@
   :ensure (lean4-mode
            :host github
            :repo "leanprover-community/lean4-mode"
-           :files ("*.el" "data"))
+           :files (:defaults "data"))
   :mode
   ("\\.lean\\'" . lean4-mode)
   :interpreter
