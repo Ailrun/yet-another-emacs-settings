@@ -18,8 +18,7 @@
                           #'pcomplete-completions-at-point nil t)))
   :config
   (org-babel-do-load-languages 'org-babel-load-languages
-                               '((coq . t)
-                                 (emacs-lisp . t)
+                               '((emacs-lisp . t)
                                  (haskell . t)
                                  (makefile . t)
                                  (org . t))))
