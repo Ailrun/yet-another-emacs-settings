@@ -8,10 +8,9 @@
 
 (use-package lean4-mode
   :if (version<= "29.1" emacs-version)
-  :ensure (lean4-mode
-           :host github
+  :ensure (:host github
            :repo "leanprover-community/lean4-mode"
-           :files (:defaults "data"))
+           :files ("*.el" "data"))
   :mode
   ("\\.lean\\'" . lean4-mode)
   :interpreter
